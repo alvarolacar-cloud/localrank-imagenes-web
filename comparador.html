@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elige como captar clientes locales — Presencia Digital Local</title>
+  <meta name="description" content="Compara nuestros servicios: Google Maps desde 297eur/mes o Presencia Digital completa desde 497eur/mes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .compare-cards { display:grid; grid-template-columns:1fr 1fr; gap:32px; max-width:800px; margin:0 auto; }
+    .compare-card { background:#fff; border:1px solid var(--border); border-radius:var(--radius); padding:40px 32px; text-align:center; transition:transform var(--transition),box-shadow var(--transition); }
+    .compare-card:hover { transform:translateY(-4px); box-shadow:var(--shadow-lg); }
+    .compare-card.featured { border:2px solid var(--red); position:relative; }
+    .compare-card.featured::before { content:'Sistema completo'; position:absolute; top:-14px; left:50%; transform:translateX(-50%); background:var(--red); color:#fff; font-size:12px; font-weight:700; padding:4px 16px; border-radius:20px; white-space:nowrap; }
+    .compare-card .service-icon { width:64px; height:64px; margin:0 auto 16px; display:flex; align-items:center; justify-content:center; }
+    .compare-card .service-icon img { width:48px; height:48px; }
+    .compare-card h3 { font-size:24px; font-weight:800; margin-bottom:4px; }
+    .compare-card .from { font-size:14px; color:var(--text-muted); margin-bottom:16px; }
+    .compare-card .from strong { font-size:32px; font-weight:900; color:var(--red); }
+    .compare-card .desc { font-size:15px; color:var(--text-muted); margin-bottom:20px; line-height:1.5; }
+    .compare-card ul { text-align:left; margin-bottom:24px; }
+    .compare-card li { display:flex; align-items:flex-start; gap:8px; padding:6px 0; font-size:14px; }
+    .compare-card li::before { content:'\2713'; color:var(--green); font-weight:700; flex-shrink:0; }
+    .compare-card .btn, .compare-card .btn-outline { width:100%; }
+    @media (max-width:700px) { .compare-cards { grid-template-columns:1fr; max-width:420px; } }
+  </style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="logo" href="index.html"><div class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg></div> Presencia Digital Local</a>
+    <nav class="nav-menu">
+      <a href="index.html">Inicio</a>
+      <a href="como-funciona.html">Como funciona</a>
+      <a href="presencia-digital-local.html">Nuestro servicio</a>
+      <a href="casos-reales.html">Casos reales</a>
+      <a href="zonas.html">Zonas</a>
+      <a href="planes.html">Planes y precios</a>
+    </nav>
+    <div class="topbar-right">
+      <div class="phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 900 920 252</div>
+      <a class="btn" href="#">Solicita tu valoracion</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" style="padding:48px 0;">
+  <div class="container" style="text-align:center;">
+    <h1>Elige como quieres captar<br>clientes locales</h1>
+    <p class="lead" style="margin:0 auto 12px;">Empieza apareciendo en Google Maps o construye una presencia digital completa para dominar tu zona.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="compare-cards">
+      <!-- GOOGLE MAPS -->
+      <div class="compare-card">
+        <div class="service-icon" style="background:var(--red-light);border-radius:50%;">
+          <span style="font-size:32px;">&#x1F4CD;</span>
+        </div>
+        <h3>Google Maps</h3>
+        <div class="from">Desde <strong>297&euro;</strong>/mes</div>
+        <div class="desc">Aparece cuando te buscan. Optimizacion de tu ficha de Google para captar llamadas y visitas.</div>
+        <ul>
+          <li>Optimizacion de ficha Google</li>
+          <li>Publicaciones locales</li>
+          <li>Gestion de resenas</li>
+          <li>Informe mensual</li>
+        </ul>
+        <div style="display:grid;gap:8px;">
+          <a class="btn-outline" href="planes.html">Mas info</a>
+          <a class="btn" href="contacto.html">Lo quiero</a>
+        </div>
+      </div>
+
+      <!-- PRESENCIA DIGITAL -->
+      <div class="compare-card featured">
+        <div class="service-icon" style="background:var(--red-light);border-radius:50%;">
+          <span style="font-size:32px;">&#x1F310;</span>
+        </div>
+        <h3>Presencia Digital</h3>
+        <div class="from">Desde <strong>497&euro;</strong>/mes</div>
+        <div class="desc">Domina tu zona. Google Maps + web local + redes sociales + autoridad local completa.</div>
+        <ul>
+          <li>Google Maps optimizado</li>
+          <li>Web local profesional y preparada para captar</li>
+          <li>Redes sociales locales</li>
+          <li>Citas y autoridad local</li>
+          <li>Exclusividad por zona garantizada</li>
+        </ul>
+        <div style="display:grid;gap:8px;">
+          <a class="btn-outline" href="presencia-digital-local.html">Mas info</a>
+          <a class="btn" href="contacto.html">Lo quiero</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="trust-items" style="justify-content:center;margin-top:40px;display:flex;gap:24px;flex-wrap:wrap;">
+      <div class="trust-item"><span class="dot"></span> Sin permanencia</div>
+      <div class="trust-item"><span class="dot"></span> Solo una empresa por zona</div>
+      <div class="trust-item"><span class="dot"></span> Preparado para captar llamadas locales</div>
+      <div class="trust-item"><span class="dot"></span> Resultados medibles</div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <h2>Ventajas de trabajar con nuestro sistema</h2>
+    </div>
+    <div class="advantages-grid">
+      <div class="advantage-card">
+        <div class="advantage-icon">&#x1F4CD;</div>
+        <h3>Mas visibilidad local</h3>
+        <p>Aparece en las primeras posiciones de Google y Google Maps cuando buscan tu servicio en tu zona.</p>
+      </div>
+      <div class="advantage-card">
+        <div class="advantage-icon">&#x1F4DE;</div>
+        <h3>Mas llamadas y clientes</h3>
+        <p>Convierte las busquedas en llamadas, formularios y presupuestos reales.</p>
+      </div>
+      <div class="advantage-card">
+        <div class="advantage-icon">&#x1F3AF;</div>
+        <h3>Exclusividad por zona</h3>
+        <p>Solo trabajamos con una empresa por sector y zona. Nunca competiras con nuestros propios clientes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-banner">
+      <div>
+        <h2>No sabes cual elegir?</h2>
+        <p>Contactanos y te asesoramos sin compromiso. Analizamos tu zona y te recomendamos la mejor opcion.</p>
+      </div>
+      <a class="btn-white" href="contacto.html">Solicita tu valoracion</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div><a class="logo" href="index.html"><div class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg></div> Presencia Digital Local</a><p class="footer-desc">Te ayudamos a conseguir mas clientes locales desde Google.</p></div>
+    <div><h4>Servicios</h4><a href="presencia-digital-local.html">Presencia Digital Local</a><a href="negocios.html">Negocios</a><a href="zonas.html">Zonas</a><a href="casos-reales.html">Casos reales</a></div>
+    <div><h4>Empresa</h4><a href="como-funciona.html">Como funciona</a><a href="planes.html">Planes y precios</a><a href="contacto.html">Contacto</a></div>
+    <div><h4>Recursos</h4><a href="#">Blog</a><a href="#">Guias y consejos</a><a href="#">Preguntas frecuentes</a></div>
+  </div>
+  <div class="container footer-bottom"><span>&copy; 2026 Presencia Digital Local &middot; Privacidad &middot; Aviso legal &middot; Cookies</span><div class="footer-phone"><div><strong>900 920 252</strong><span>Lunes a viernes de 9:00 a 18:00</span></div><a class="btn" href="#" style="padding:10px 20px;font-size:14px;">Solicita tu valoracion</a></div></div>
+</footer>
+
+</body>
+</html>
